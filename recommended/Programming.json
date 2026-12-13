@@ -315,13 +315,6 @@
       "type": "rss",
       "url": "https://thewomenintechshow.com/category/podcast/feed/",
       "description": "A podcast about what we work on, not what it feels like to be a woman in tech. Hosted by Edaena Salinas, Software Engineer at Microsoft. Website: wit.fm"
-    },
-    {
-      "title": "Programming",
-      "text": "Programming",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/programming/.rss",
-      "description": "Computer Programming"
     }
   ]
 }

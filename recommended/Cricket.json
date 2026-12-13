@@ -23,13 +23,6 @@
       "description": ""
     },
     {
-      "title": "Cricket",
-      "text": "Cricket",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/Cricket/.rss",
-      "description": "News, banter and occasional serious discussion on the great game."
-    },
-    {
       "title": "Cricket Unfiltered",
       "text": "Cricket Unfiltered",
       "type": "rss",

@@ -23,13 +23,6 @@
       "description": "Headline News - powered by FeedBurner"
     },
     {
-      "title": "Tennis News and Discussion",
-      "text": "Tennis News and Discussion",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/tennis/.rss",
-      "description": ""
-    },
-    {
       "title": "Perfect Tennis",
       "text": "Perfect Tennis",
       "type": "rss",

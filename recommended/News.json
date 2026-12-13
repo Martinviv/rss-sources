@@ -51,13 +51,6 @@
       "description": "The Washington Post World section provides information and analysis of breaking world news stories. In addition to our world news and video, Post World News offers discussions and blogs on major international news and economic issues."
     },
     {
-      "title": "World News",
-      "text": "World News",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/worldnews/.rss",
-      "description": "A place for major news from around the world, excluding US-internal news."
-    },
-    {
       "title": "World News Headlines, Latest International News, World Breaking News - Times of India",
       "text": "World News Headlines, Latest International News, World Breaking News - Times of India",
       "type": "rss",

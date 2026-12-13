@@ -402,7 +402,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Android in The Airbnb Tech Blog on Medium | [https://medium.com/feed/airbnb-engineering/tagged/android](https://medium.com/feed/airbnb-engineering/tagged/android) |
 | ChRyNaN Codes | [https://chrynan.codes/rss/](https://chrynan.codes/rss/) |
 | Dan Lew Codes | [https://blog.danlew.net/rss/](https://blog.danlew.net/rss/) |
-| Developing Android Apps | [https://reddit.com/r/androiddev.rss](https://reddit.com/r/androiddev.rss) |
 | Droidcon SF | [https://www.youtube.com/feeds/videos.xml?channel_id=UCKubKoe1CBw_-n_GXetEQbg](https://www.youtube.com/feeds/videos.xml?channel_id=UCKubKoe1CBw_-n_GXetEQbg) |
 | Fragmented - The Software Podcast | [https://feeds.simplecast.com/LpAGSLnY](https://feeds.simplecast.com/LpAGSLnY) |
 | Goobar | [https://goobar.dev/feed](https://goobar.dev/feed) |
@@ -426,7 +425,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Title | URL |
 |-------|-----|
 | All About Android (Audio) | [https://feeds.twit.tv/aaa.xml](https://feeds.twit.tv/aaa.xml) |
-| Android | [https://www.reddit.com/r/android/.rss](https://www.reddit.com/r/android/.rss) |
 | Android Authority | [https://www.androidauthority.com/feed](https://www.androidauthority.com/feed) |
 | Android Authority | [https://www.youtube.com/feeds/videos.xml?user=AndroidAuthority](https://www.youtube.com/feeds/videos.xml?user=AndroidAuthority) |
 | Android Authority Podcast | [https://androidauthority.libsyn.com/rss](https://androidauthority.libsyn.com/rss) |
@@ -461,9 +459,7 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Macworld.com | [https://www.macworld.com/index.rss](https://www.macworld.com/index.rss) |
 | Marco.org | [https://marco.org/rss](https://marco.org/rss) |
 | OS X Daily | [https://feeds.feedburner.com/osxdaily](https://feeds.feedburner.com/osxdaily) |
-| r/iPhone | [https://www.reddit.com/r/iphone/.rss](https://www.reddit.com/r/iphone/.rss) |
 | The Loop | [https://www.loopinsight.com/feed](https://www.loopinsight.com/feed) |
-| The unofficial Apple community | [https://www.reddit.com/r/apple/.rss](https://www.reddit.com/r/apple/.rss) |
 
 ### [Architecture](recommended/Architecture.json)
 
@@ -474,7 +470,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Archinect - News | [https://archinect.com/feed/1/news](https://archinect.com/feed/1/news) |
 | Architectural Digest | [https://www.architecturaldigest.com/feed/rss](https://www.architecturaldigest.com/feed/rss) |
 | Architectural Digest | [https://www.youtube.com/feeds/videos.xml?user=ArchitecturalDigest](https://www.youtube.com/feeds/videos.xml?user=ArchitecturalDigest) |
-| Architecture | [https://www.reddit.com/r/architecture/.rss](https://www.reddit.com/r/architecture/.rss) |
 | Architecture – designboom \| architecture and design magazine | [https://www.designboom.com/architecture/feed/](https://www.designboom.com/architecture/feed/) |
 | Architecture – Dezeen | [https://www.dezeen.com/architecture/feed/](https://www.dezeen.com/architecture/feed/) |
 | Comments on: | [https://inhabitat.com/architecture/feed/](https://inhabitat.com/architecture/feed/) |
@@ -506,7 +501,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | BOOK RIOT | [https://bookriot.com/feed/](https://bookriot.com/feed/) |
 | Kirkus Reviews | [https://www.kirkusreviews.com/feeds/rss/](https://www.kirkusreviews.com/feeds/rss/) |
 | Page Array – NewInBooks | [https://www.newinbooks.com/feed/](https://www.newinbooks.com/feed/) |
-| So many books, so little time | [https://reddit.com/r/books/.rss](https://reddit.com/r/books/.rss) |
 | Wokeread | [https://wokeread.home.blog/feed/](https://wokeread.home.blog/feed/) |
 
 ### [Business & Economy](recommended/Business%20%26%20Economy.json)
@@ -542,7 +536,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | BMW BLOG | [https://feeds.feedburner.com/BmwBlog](https://feeds.feedburner.com/BmwBlog) |
 | Car Body Design | [https://www.carbodydesign.com/feed/](https://www.carbodydesign.com/feed/) |
 | Carscoops | [https://www.carscoops.com/feed/](https://www.carscoops.com/feed/) |
-| Formula 1 | [https://www.reddit.com/r/formula1/.rss](https://www.reddit.com/r/formula1/.rss) |
 | Jalopnik | [https://jalopnik.com/rss](https://jalopnik.com/rss) |
 | Latest Content - Car and Driver | [https://www.caranddriver.com/rss/all.xml/](https://www.caranddriver.com/rss/all.xml/) |
 | Section Page News - Automotive News | [https://feeds.feedburner.com/autonews/AutomakerNews](https://feeds.feedburner.com/autonews/AutomakerNews) |
@@ -558,7 +551,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | BBC Sport - Cricket | [https://feeds.bbci.co.uk/sport/cricket/rss.xml](https://feeds.bbci.co.uk/sport/cricket/rss.xml) |
 | Can't Bowl Can't Throw Cricket Show | [https://feeds.feedburner.com/cantbowlcantthrow](https://feeds.feedburner.com/cantbowlcantthrow) |
 | Cricbuzz | [https://www.youtube.com/feeds/videos.xml?channel_id=UCSRQXk5yErn4e14vN76upOw](https://www.youtube.com/feeds/videos.xml?channel_id=UCSRQXk5yErn4e14vN76upOw) |
-| Cricket | [https://www.reddit.com/r/Cricket/.rss](https://www.reddit.com/r/Cricket/.rss) |
 | Cricket \| The Guardian | [https://www.theguardian.com/sport/cricket/rss](https://www.theguardian.com/sport/cricket/rss) |
 | Cricket news from ESPN Cricinfo.com | [https://www.espncricinfo.com/rss/content/story/feeds/0.xml](https://www.espncricinfo.com/rss/content/story/feeds/0.xml) |
 | Cricket Unfiltered | [https://rss.acast.com/cricket-unfiltered](https://rss.acast.com/cricket-unfiltered) |
@@ -635,9 +627,7 @@ Currently, the suggested sources for topics are primarily in English. However, y
 
 | Title | URL |
 |-------|-----|
-| EFL Championship | [https://www.reddit.com/r/Championship/.rss?format=xml](https://www.reddit.com/r/Championship/.rss?format=xml) |
 | ESPN.com - Soccer | [https://www.espn.com/espn/rss/soccer/news](https://www.espn.com/espn/rss/soccer/news) |
-| Football - The People's Sport | [https://www.reddit.com/r/football/.rss?format=xml](https://www.reddit.com/r/football/.rss?format=xml) |
 | Football365 | [https://www.football365.com/f365-features/feed](https://www.football365.com/f365-features/feed) |
 | Soccer News | [https://www.soccernews.com/feed](https://www.soccernews.com/feed) |
 
@@ -674,7 +664,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Makeup and Beauty Blog \| Makeup Reviews, Swatches and How-To Makeup | [https://www.makeupandbeautyblog.com/feed/](https://www.makeupandbeautyblog.com/feed/) |
 | PlayStation.Blog | [https://feeds.feedburner.com/psblog](https://feeds.feedburner.com/psblog) |
 | Polygon.com | [https://www.polygon.com/feed/](https://www.polygon.com/feed/) |
-| r/gaming | [https://www.reddit.com/r/gaming.rss](https://www.reddit.com/r/gaming.rss) |
 | Rock, Paper, Shotgun | [https://feeds.feedburner.com/RockPaperShotgun](https://feeds.feedburner.com/RockPaperShotgun) |
 | Steam RSS News Feed | [https://store.steampowered.com/feeds/news.xml](https://store.steampowered.com/feeds/news.xml) |
 | The Ancient Gaming Noob | [https://feeds.feedburner.com/TheAncientGamingNoob](https://feeds.feedburner.com/TheAncientGamingNoob) |
@@ -708,7 +697,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Fubiz Media | [https://feeds.feedburner.com/fubiz](https://feeds.feedburner.com/fubiz) |
 | Ideal Home | [https://www.idealhome.co.uk/feed](https://www.idealhome.co.uk/feed) |
 | In My Own Style | [https://inmyownstyle.com/feed](https://inmyownstyle.com/feed) |
-| Interior Design (Interior Architecture) | [https://www.reddit.com/r/InteriorDesign/.rss](https://www.reddit.com/r/InteriorDesign/.rss) |
 | Interior Design Ideas | [https://www.home-designing.com/feed](https://www.home-designing.com/feed) |
 | Interior Design Latest | [https://www.interiordesign.net/rss/](https://www.interiordesign.net/rss/) |
 | Interior Design – Design Milk | [https://design-milk.com/category/interior-design/feed/](https://design-milk.com/category/interior-design/feed/) |
@@ -734,7 +722,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Film School Rejects | [https://filmschoolrejects.com/feed/](https://filmschoolrejects.com/feed/) |
 | FirstShowing.net | [https://www.firstshowing.net/feed/](https://www.firstshowing.net/feed/) |
 | IndieWire | [https://www.indiewire.com/feed](https://www.indiewire.com/feed) |
-| Movie News and Discussion | [https://reddit.com/r/movies/.rss](https://reddit.com/r/movies/.rss) |
 | Movies | [https://www.bleedingcool.com/movies/feed/](https://www.bleedingcool.com/movies/feed/) |
 | The A.V. Club | [https://www.avclub.com/rss.xml](https://www.avclub.com/rss.xml) |
 | Variety | [https://variety.com/feed/](https://variety.com/feed/) |
@@ -763,7 +750,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | NYT > World News | [https://rss.nytimes.com/services/xml/rss/nyt/World.xml](https://rss.nytimes.com/services/xml/rss/nyt/World.xml) |
 | Top stories - Google News | [https://news.google.com/rss](https://news.google.com/rss) |
 | World | [https://feeds.washingtonpost.com/rss/world](https://feeds.washingtonpost.com/rss/world) |
-| World News | [https://www.reddit.com/r/worldnews/.rss](https://www.reddit.com/r/worldnews/.rss) |
 | World news \| The Guardian | [https://www.theguardian.com/world/rss](https://www.theguardian.com/world/rss) |
 | World News Headlines, Latest International News, World Breaking News - Times of India | [https://timesofindia.indiatimes.com/rssfeeds/296589292.cms](https://timesofindia.indiatimes.com/rssfeeds/296589292.cms) |
 | Yahoo News - Latest News and Headlines | [https://www.yahoo.com/news/rss](https://www.yahoo.com/news/rss) |
@@ -814,7 +800,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Podcast – Software Engineering Daily | [https://softwareengineeringdaily.com/category/podcast/feed](https://softwareengineeringdaily.com/category/podcast/feed) |
 | Posts on > /dev/null | [https://www.thirtythreeforty.net/posts/index.xml](https://www.thirtythreeforty.net/posts/index.xml) |
 | Prezi Engineering - Medium | [https://engineering.prezi.com/feed](https://engineering.prezi.com/feed) |
-| Programming | [https://www.reddit.com/r/programming/.rss](https://www.reddit.com/r/programming/.rss) |
 | Programming Throwdown | [https://feeds.feedburner.com/ProgrammingThrowdown](https://feeds.feedburner.com/ProgrammingThrowdown) |
 | Programming – The Crazy Programmer | [https://www.thecrazyprogrammer.com/category/programming/feed](https://www.thecrazyprogrammer.com/category/programming/feed) |
 | Robert Heaton \| Blog | [https://robertheaton.com/feed.xml](https://robertheaton.com/feed.xml) |
@@ -852,7 +837,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Phys.org - latest science and technology news stories | [https://phys.org/rss-feed/](https://phys.org/rss-feed/) |
 | Probably Science | [https://probablyscience.libsyn.com/rss](https://probablyscience.libsyn.com/rss) |
 | Radiolab | [https://feeds.simplecast.com/EmVW7VGp](https://feeds.simplecast.com/EmVW7VGp) |
-| Reddit Science | [https://reddit.com/r/science/.rss](https://reddit.com/r/science/.rss) |
 | Sawbones: A Marital Tour of Misguided Medicine | [https://feeds.simplecast.com/y1LF_sn2](https://feeds.simplecast.com/y1LF_sn2) |
 | Science Latest | [https://www.wired.com/feed/category/science/latest/rss](https://www.wired.com/feed/category/science/latest/rss) |
 | Science Vs | [https://feeds.megaphone.fm/sciencevs](https://feeds.megaphone.fm/sciencevs) |
@@ -867,7 +851,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 
 | Title | URL |
 |-------|-----|
-| /r/space: news, articles and discussion | [https://www.reddit.com/r/space/.rss?format=xml](https://www.reddit.com/r/space/.rss?format=xml) |
 | ESA Observing the Earth | [https://www.esa.int/rssfeed/Our_Activities/Observing_the_Earth](https://www.esa.int/rssfeed/Our_Activities/Observing_the_Earth) |
 | ESA Top News | [https://www.esa.int/rssfeed/Our_Activities/Space_News](https://www.esa.int/rssfeed/Our_Activities/Space_News) |
 | NASA Breaking News | [https://www.nasa.gov/rss/dyn/breaking_news.rss](https://www.nasa.gov/rss/dyn/breaking_news.rss) |
@@ -885,7 +868,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 |-------|-----|
 | BBC Sport - Sport | [https://feeds.bbci.co.uk/sport/rss.xml](https://feeds.bbci.co.uk/sport/rss.xml) |
 | ESPN.com - Top News | [https://www.espn.com/espn/rss/news](https://www.espn.com/espn/rss/news) |
-| Reddit Sports | [https://www.reddit.com/r/sports.rss](https://www.reddit.com/r/sports.rss) |
 | Sports News - Latest Sports and Football News \| Sky News | [https://feeds.skynews.com/feeds/rss/sports.xml](https://feeds.skynews.com/feeds/rss/sports.xml) |
 | Sportskeeda | [https://www.sportskeeda.com/feed](https://www.sportskeeda.com/feed) |
 | Yahoo! Sports - News, Scores, Standings, Rumors, Fantasy Games | [https://sports.yahoo.com/rss/](https://sports.yahoo.com/rss/) |
@@ -949,7 +931,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 
 | Title | URL |
 |-------|-----|
-| Television News and Discussion | [https://reddit.com/r/television/.rss](https://reddit.com/r/television/.rss) |
 | The A.V. Club | [https://tv.avclub.com/rss](https://tv.avclub.com/rss) |
 | The TV Addict | [https://feeds.feedburner.com/thetvaddict/AXob](https://feeds.feedburner.com/thetvaddict/AXob) |
 | TV | [https://www.bleedingcool.com/tv/feed/](https://www.bleedingcool.com/tv/feed/) |
@@ -965,7 +946,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | Essential Tennis Podcast - Instruction, Lessons, Tips | [https://feed.podbean.com/essentialtennis/feed.xml](https://feed.podbean.com/essentialtennis/feed.xml) |
 | Perfect Tennis | [https://www.perfect-tennis.com/feed/](https://www.perfect-tennis.com/feed/) |
 | Tennis - ATP World Tour | [https://www.atptour.com/en/media/rss-feed/xml-feed](https://www.atptour.com/en/media/rss-feed/xml-feed) |
-| Tennis News and Discussion | [https://www.reddit.com/r/tennis/.rss](https://www.reddit.com/r/tennis/.rss) |
 
 ### [Travel](recommended/Travel.json)
 
@@ -987,7 +967,6 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | JUST™ Creative | [https://feeds.feedburner.com/JustCreativeDesignBlog](https://feeds.feedburner.com/JustCreativeDesignBlog) |
 | NN/g latest articles and announcements | [https://www.nngroup.com/feed/rss/](https://www.nngroup.com/feed/rss/) |
 | Usability Geek | [https://usabilitygeek.com/feed/](https://usabilitygeek.com/feed/) |
-| User Experience | [https://www.reddit.com/r/userexperience/.rss](https://www.reddit.com/r/userexperience/.rss) |
 | UX Blog – UX Studio | [https://uxstudioteam.com/ux-blog/feed/](https://uxstudioteam.com/ux-blog/feed/) |
 | UX Collective - Medium | [https://uxdesign.cc/feed](https://uxdesign.cc/feed) |
 | UX Movement | [https://uxmovement.com/feed/](https://uxmovement.com/feed/) |

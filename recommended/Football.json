@@ -2,20 +2,6 @@
   "title": "Football",
   "feeds": [
     {
-      "title": "EFL Championship",
-      "text": "EFL Championship",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/Championship/.rss?format=xml",
-      "description": "Home of the EFL Championship on Reddit"
-    },
-    {
-      "title": "Football - The People's Sport",
-      "text": "Football - The People's Sport",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/football/.rss?format=xml",
-      "description": "Home of Football. News, Rumours, Analysis, gossip and much more."
-    },
-    {
       "title": "ESPN.com - Soccer",
       "text": "ESPN.com - Soccer",
       "type": "rss",

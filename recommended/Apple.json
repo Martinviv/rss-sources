@@ -93,25 +93,11 @@
       "description": "Making Sense of Technology"
     },
     {
-      "title": "The unofficial Apple community",
-      "text": "The unofficial Apple community",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/apple/.rss",
-      "description": "An unofficial community to discuss Apple devices and software, including news, rumors, opinions and analysis pertaining to the company located at One Apple Park Way."
-    },
-    {
       "title": "iMore - The #1 iPhone, iPad, and iPod touch blog",
       "text": "iMore - The #1 iPhone, iPad, and iPod touch blog",
       "type": "rss",
       "url": "https://feeds.feedburner.com/TheiPhoneBlog",
       "description": "More news and rumors, more help and how-tos, more app and accessory reviews, more iPhone and iPad and iPod touch. More of everything you love. iMore."
-    },
-    {
-      "title": "r/iPhone",
-      "text": "r/iPhone",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/iphone/.rss",
-      "description": "Reddit’s corner for iPhone lovers (or those who mildly enjoy it...)"
     }
   ]
 }

@@ -16,13 +16,6 @@
       "description": ""
     },
     {
-      "title": "Android",
-      "text": "Android",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/android/.rss",
-      "description": "Android news, reviews, tips, and discussions about rooting, tutorials, and apps. Generic discussion about phones/tablets is allowed, but technical-support, upgrade related questions or buy/sell posts, app recommendations and carrier-related issues should be asked in their respective subreddits!"
-    },
-    {
       "title": "Android Authority",
       "text": "Android Authority",
       "type": "rss",
