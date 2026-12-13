@@ -51,13 +51,6 @@
       "description": "The Voice of Creative Independence"
     },
     {
-      "title": "Movie News and Discussion",
-      "text": "Movie News and Discussion",
-      "type": "rss",
-      "url": "https://reddit.com/r/movies/.rss",
-      "description": "News and Discussion about Major Motion Pictures"
-    },
-    {
       "title": "Movies",
       "text": "Movies",
       "type": "rss",

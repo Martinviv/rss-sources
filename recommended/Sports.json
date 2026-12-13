@@ -9,13 +9,6 @@
       "description": ""
     },
     {
-      "title": "Reddit Sports",
-      "text": "Reddit Sports",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/sports.rss",
-      "description": "Sports News and Highlights from the NFL, NBA, NHL, MLB, MLS, and leagues around the world."
-    },
-    {
       "title": "Sports News - Latest Sports and Football News | Sky News",
       "text": "Sports News - Latest Sports and Football News | Sky News",
       "type": "rss",

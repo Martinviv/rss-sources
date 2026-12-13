@@ -2,13 +2,6 @@
   "title": "Space",
   "feeds": [
     {
-      "title": "/r/space: news, articles and discussion",
-      "text": "/r/space: news, articles and discussion",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/space/.rss?format=xml",
-      "description": "Share and discuss informative content on: * Astrophysics * Cosmology * Space Exploration * Planetary Science * Astrobiology"
-    },
-    {
       "title": "NASA Breaking News",
       "text": "NASA Breaking News",
       "type": "rss",

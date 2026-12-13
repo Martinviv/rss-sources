@@ -93,13 +93,6 @@
       "description": "Radiolab is one of the most beloved podcasts and public radio shows in the world. The show is known for its deep-dive journalism and innovative sound design. Created in 2002 by host Jad Abumrad, the program began as an exploration of scientific inquiry. Over the years it has evolved to become a platform for long-form journalism and storytelling. Radiolab is co-hosted by Lulu Miller and Latif Nasser."
     },
     {
-      "title": "Reddit Science",
-      "text": "Reddit Science",
-      "type": "rss",
-      "url": "https://reddit.com/r/science/.rss",
-      "description": "This community is a place to share and discuss new scientific research. Read about the latest advances in astronomy, biology, medicine, physics, social science, and more. Find and submit new publications and popular science coverage of current research."
-    },
-    {
       "title": "Sawbones: A Marital Tour of Misguided Medicine",
       "text": "Sawbones: A Marital Tour of Misguided Medicine",
       "type": "rss",

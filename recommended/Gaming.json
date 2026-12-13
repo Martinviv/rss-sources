@@ -105,13 +105,6 @@
       "type": "rss",
       "url": "https://majornelson.com/feed/",
       "description": "Xbox news and facts direct from the source"
-    },
-    {
-      "title": "r/gaming",
-      "text": "r/gaming",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/gaming.rss",
-      "description": "A subreddit for (almost) anything related to games - video games, board games, card games, etc. (but not sports)."
     }
   ]
 }

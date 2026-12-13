@@ -65,13 +65,6 @@
       "description": "Breaking Car News, Scoops and Reviews"
     },
     {
-      "title": "Formula 1",
-      "text": "Formula 1",
-      "type": "rss",
-      "url": "https://www.reddit.com/r/formula1/.rss",
-      "description": "The best independent Formula 1 community anywhere. News, stories and discussion from and about the world of Formula 1."
-    },
-    {
       "title": "Jalopnik",
       "text": "Jalopnik",
       "type": "rss",
