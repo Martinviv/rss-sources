@@ -386,6 +386,12 @@ Currently, the suggested sources for topics are primarily in English. However, y
 | WSJ.com: World News | [https://feeds.a.dj.com/rss/RSSWorldNews.xml](https://feeds.a.dj.com/rss/RSSWorldNews.xml) |
 | Yahoo News - Latest News and Headlines | [https://news.yahoo.com/rss/mostviewed](https://news.yahoo.com/rss/mostviewed) |
 
+### [Vietnam](countries/Vietnam.json)
+
+| Title | URL |
+|-------|-----|
+| Health Vietnam | [https://healthvietnam.com/feed.xml](https://healthvietnam.com/feed.xml) |
+
 
 ## recommended
 
