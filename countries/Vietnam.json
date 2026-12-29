@@ -1,0 +1,12 @@
+{
+  "title": "Vietnam",
+  "feeds": [
+    {
+      "title": "Health Vietnam",
+      "text": "Health Vietnam",
+      "type": "rss",
+      "url": "https://healthvietnam.com/feed.xml",
+      "description": "Evidence-based Vietnamese and bilingual health education, clinical calculator updates, and public health reference guides (educational reference only)."
+    }
+  ]
+}
